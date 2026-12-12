@@ -23,7 +23,7 @@ from urllib.parse import urljoin
 # ==========================================
 # Fill these in directly (simplest way to run on your own server), OR set
 # BOT_TOKEN / BOT_OWNER_ID as environment variables — env vars win if set.
-BOT_TOKEN_HARDCODED = "8610615331:AAGXAtx49MkPGp7M93VSOac_TNIqnIalR5o"  # Set BOT_TOKEN in the environment.
+BOT_TOKEN_HARDCODED = "8610615331:AAHz95F7WQn8tdTVp4AGyw7fDEEmZFZAG4k"  # Set BOT_TOKEN in the environment.
 BOT_OWNER_ID_HARDCODED = "5693064544"  # Set BOT_OWNER_ID in the environment.
 
 TOKEN = os.environ.get("BOT_TOKEN") or BOT_TOKEN_HARDCODED
